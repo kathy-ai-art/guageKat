@@ -166,6 +166,10 @@ func TestDispatch(t *testing.T) {
 			}
 		})
 	}
+	t.Run("parseFailOn boundary", testParseFailOnBoundary)
+	t.Run("parseConcurrency boundary", testParseConcurrencyBoundary)
+	t.Run("validFormat boundary", testValidFormatBoundary)
+	t.Run("reportError boundary", testReportErrorBoundary)
 }
 
 func TestCheckRejectsBadArguments(t *testing.T) {

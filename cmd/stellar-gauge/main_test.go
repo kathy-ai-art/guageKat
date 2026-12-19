@@ -10,7 +10,7 @@ import (
 	"github.com/posture-sec/guage/internal/run"
 )
 
-func TestParseFailOnBoundary(t *testing.T) {
+func testParseFailOnBoundary(t *testing.T) {
 	t.Parallel()
 	cases := []struct {
 		name   string
@@ -37,7 +37,7 @@ func TestParseFailOnBoundary(t *testing.T) {
 	}
 }
 
-func TestParseConcurrencyBoundary(t *testing.T) {
+func testParseConcurrencyBoundary(t *testing.T) {
 	t.Parallel()
 	cases := []struct {
 		name   string
@@ -66,7 +66,7 @@ func TestParseConcurrencyBoundary(t *testing.T) {
 	}
 }
 
-func TestValidFormatBoundary(t *testing.T) {
+func testValidFormatBoundary(t *testing.T) {
 	t.Parallel()
 	cases := []struct {
 		name  string
@@ -92,7 +92,7 @@ func TestValidFormatBoundary(t *testing.T) {
 	}
 }
 
-func TestReportErrorBoundary(t *testing.T) {
+func testReportErrorBoundary(t *testing.T) {
 	t.Parallel()
 	cases := []struct {
 		name       string
